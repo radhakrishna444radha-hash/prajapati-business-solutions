@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>List Your Property | PRAJAPATI BUSINESS SOLUTIONS</title>
+
+  <meta name="description" content="Submit your property for sale, rent or lease with PRAJAPATI BUSINESS SOLUTIONS.">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="brand">
+        <span class="brand-name">PRAJAPATI BUSINESS SOLUTIONS</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="property-listings.html">Properties</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- PAGE HEADING -->
+  <section class="page-head">
+    <div class="container">
+
+      <p class="crumbs">
+        <a href="index.html">Home</a> /
+        <a href="property-listings.html">Property Listings</a> /
+        List Your Property
+      </p>
+
+      <h1>List Your Property</h1>
+
+      <p>
+        Looking to sell, rent or lease your property?
+        Share your property details with us.
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- PROPERTY SUBMISSION FORM -->
+  <section class="section">
+    <div class="container">
+
+      <div class="form-container">
+
+        <div class="section-heading">
+          <h2>Property Details</h2>
+          <p>
+            Please provide accurate information about your property.
+          </p>
+        </div>
+
+
+        <form id="property-submit-form" enctype="multipart/form-data">
+
+          <!-- LISTING TYPE -->
+          <div class="form-group">
+            <label for="listing_type">What do you want to do? *</label>
+
+            <select id="listing_type" name="listing_type" required>
+              <option value="">Select an option</option>
+              <option value="sale">Sell Property</option>
+              <option value="rent">Rent Property</option>
+              <option value="lease">Lease Property</option>
+            </select>
+          </div>
+
+
+          <!-- PROPERTY TYPE -->
+          <div class="form-group">
+            <label for="property_type">Property Type *</label>
+
+            <select id="property_type" name="property_type" required>
+              <option value="">Select property type</option>
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="agricultural">Agricultural Land</option>
+              <option value="plot">Plot / Land</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+
+          <!-- PROPERTY TITLE -->
+          <div class="form-group">
+            <label for="title">Property Title *</label>
+
+            <input
+              type="text"
+              id="title"
+              name="title"
+              placeholder="Example: 2 BHK House in Guna"
+              maxlength="150"
+              required
+            >
+          </div>
+
+
+          <!-- DESCRIPTION -->
+          <div class="form-group">
+            <label for="description">Property Description *</label>
+
+            <textarea
+              id="description"
+              name="description"
+              rows="5"
+              maxlength="5000"
+              placeholder="Describe your property, its condition, facilities and other important details..."
+              required
+            ></textarea>
+          </div>
+
+
+          <!-- LOCATION -->
+          <h3>Property Location</h3>
+
+          <div class="form-group">
+            <label for="city">City / Town *</label>
+
+            <input
+              type="text"
+              id="city"
+              name="city"
+              placeholder="Enter city or town"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="state">State *</label>
+
+            <input
+              type="text"
+              id="state"
+              name="state"
+              value="Madhya Pradesh"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="address">Full Property Address *</label>
+
+            <textarea
+              id="address"
+              name="address"
+              rows="3"
+              placeholder="Enter property address or locality"
+              required
+            ></textarea>
+          </div>
+
+
+          <!-- PROPERTY SPECIFICATIONS -->
+          <h3>Property Specifications</h3>
+
+          <div class="form-group">
+            <label for="price">Expected Price / Rent Amount (₹) *</label>
+
+            <input
+              type="number"
+              id="price"
+              name="price"
+              min="1"
+              step="1"
+              placeholder="Enter expected amount"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="area_sqft">Property Area (Sq. Ft.)</label>
+
+            <input
+              type="number"
+              id="area_sqft"
+              name="area_sqft"
+              min="1"
+              step="any"
+              placeholder="Enter property area"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="bedrooms">Bedrooms</label>
+
+            <input
+              type="number"
+              id="bedrooms"
+              name="bedrooms"
+              min="0"
+              step="1"
+              placeholder="Number of bedrooms"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="bathrooms">Bathrooms</label>
+
+            <input
+              type="number"
+              id="bathrooms"
+              name="bathrooms"
+              min="0"
+              step="1"
+              placeholder="Number of bathrooms"
+            >
+          </div>
+
+
+          <!-- PROPERTY MEDIA -->
+          <h3>Property Photos & Videos</h3>
+
+          <p>
+            Upload clear photos and videos of your property.
+            You can select multiple files.
+          </p>
+
+          <div class="form-group">
+            <label for="property-images">Property Photos</label>
+
+            <input
+              type="file"
+              id="property-images"
+              name="images"
+              accept="image/jpeg,image/png,image/webp"
+              multiple
+            >
+
+            <small>
+              You can select multiple property photos.
+            </small>
+          </div>
+
+          <div class="form-group">
+            <label for="property-videos">Property Videos</label>
+
+            <input
+              type="file"
+              id="property-videos"
+              name="videos"
+              accept="video/mp4,video/webm,video/quicktime"
+              multiple
+            >
+
+            <small>
+              You can select multiple property videos.
+            </small>
+          </div>
+
+
+          <!-- OWNER DETAILS -->
+          <h3>Owner / Contact Details</h3>
+
+          <div class="form-group">
+            <label for="owner_name">Owner Full Name *</label>
+
+            <input
+              type="text"
+              id="owner_name"
+              name="owner_name"
+              placeholder="Enter your full name"
+              maxlength="150"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="owner_phone">Mobile Number *</label>
+
+            <input
+              type="tel"
+              id="owner_phone"
+              name="owner_phone"
+              placeholder="Enter 10-digit mobile number"
+              pattern="[6-9][0-9]{9}"
+              maxlength="10"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="owner_email">Email Address</label>
+
+            <input
+              type="email"
+              id="owner_email"
+              name="owner_email"
+              placeholder="Enter your email address"
+            >
+          </div>
+
+
+          <!-- CONSENT -->
+          <div class="form-group consent-group">
+
+            <label>
+              <input
+                type="checkbox"
+                id="property-consent"
+                name="consent"
+                value="true"
+                required
+              >
+
+              I confirm that the information provided is accurate
+              and I am authorised to submit this property for review.
+            </label>
+
+          </div>
+
+
+          <!-- CLOUDFLARE TURNSTILE -->
+          <div class="form-group">
+            <div
+              class="cf-turnstile"
+              data-sitekey="0x4AAAAAAGYvoOM7puNE7zyn">
+            </div>
+          </div>
+
+
+          <!-- SUBMISSION NOTICE -->
+          <div class="notice">
+            <p>
+              <strong>Important:</strong>
+              Submitting your property does not mean it will
+              automatically appear on our website.
+              Every submission will be reviewed by our team.
+              Only approved properties will be published.
+            </p>
+          </div>
+
+
+          <!-- MESSAGE -->
+          <div id="property-form-message" role="status" aria-live="polite"></div>
+
+
+          <!-- SUBMIT BUTTON -->
+          <button
+            type="submit"
+            class="btn btn-dark"
+            id="property-submit-button"
+          >
+            Submit Property for Review
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-content">
+
+        <div>
+          <h3>PRAJAPATI BUSINESS SOLUTIONS</h3>
+          <p>
+            Connecting people with reliable property,
+            security and solar service solutions.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="property-listings.html">Property Listings</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <p>Guna, Madhya Pradesh, India</p>
+          <p>Phone: +91 9039872926</p>
+          <p>Email: radhakrishna444radha@gmail.com</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 PRAJAPATI BUSINESS SOLUTIONS.
+          All Rights Reserved.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- JAVASCRIPT FILES -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/submit-property.js"></script>
+
+</body>
+</html>
