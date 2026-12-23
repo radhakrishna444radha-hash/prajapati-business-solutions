@@ -1,17 +1,14 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-<url><loc>https://prajapati-business-solutions.netlify.app/</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/about.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/services.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/property-services.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/security-guard-services.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/solar-services.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/property-listings.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/contact.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/enquiry.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/privacy-policy.html</loc></url>
-<url><loc>https://prajapati-business-solutions.netlify.app/terms-and-conditions.html</loc></url>
-
+  <url><loc>https://prajapati-business-solutions.netlify.app/</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/about.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/services.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/property-services.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/security-guard-services.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/solar-services.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/property-listings.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/contact.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/enquiry.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/privacy-policy.html</loc></url>
+  <url><loc>https://prajapati-business-solutions.netlify.app/terms-and-conditions.html</loc></url>
 </urlset>
