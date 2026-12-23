@@ -41,6 +41,7 @@ document.addEventListener('DOMContentLoaded', async function () {
         if (a.is_cover !== b.is_cover) {
           return a.is_cover ? -1 : 1;
         }
+
         return (a.sort_order || 0) - (b.sort_order || 0);
       });
   }
@@ -321,15 +322,3 @@ document.addEventListener('DOMContentLoaded', async function () {
     countElement.textContent = 'Properties could not be loaded';
   }
 });
-  .property-card-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 18px;
-}
-
-.property-card-actions a {
-  flex: 1;
-  text-align: center;
-  min-width: 120px;
-}
