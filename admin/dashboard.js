@@ -1229,6 +1229,7 @@
 
     renderPropertyDetails(property);
     propertyModal.hidden = false;
+    propertyModal.classList.add('active');
 
     if (approvePropertyButton) {
       approvePropertyButton.disabled = false;
