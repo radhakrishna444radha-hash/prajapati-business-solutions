@@ -68,7 +68,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     });
 
     countElement.textContent =
-      filtered.length + (filtered.length === 1 ? ' property found' : ' properties found');
+      filtered.length +
+      (filtered.length === 1 ? ' property found' : ' properties found');
 
     if (!filtered.length) {
       container.innerHTML = `
@@ -84,39 +85,57 @@ document.addEventListener('DOMContentLoaded', async function () {
       <div class="property-grid">
         ${filtered.map(property => {
           const media = getPropertyMedia(property.id);
-          const cover = media[0];
 
-          let photoHTML = `
-            <div class="property-photo-placeholder">
-              Property photo unavailable
-            </div>
-          `;
+          let mediaHTML = '';
 
-          if (cover && cover.url && cover.media_type === 'image') {
-            photoHTML = `
-              <img
-                class="property-photo"
-                src="${safe(cover.url)}"
-                alt="${safe(property.title)}"
-                loading="lazy"
-              >
-            `;
-          } else if (cover && cover.url && cover.media_type === 'video') {
-            photoHTML = `
-              <video
-                class="property-photo"
-                src="${safe(cover.url)}"
-                controls
-                preload="metadata"
-              ></video>
+          if (media.length > 0) {
+            mediaHTML = media.map(item => {
+              if (!item.url) return '';
+
+              if (item.media_type === 'image') {
+                return `
+                  <img
+                    class="property-photo"
+                    src="${safe(item.url)}"
+                    alt="${safe(property.title)}"
+                    loading="lazy"
+                  >
+                `;
+              }
+
+              if (item.media_type === 'video') {
+                return `
+                  <video
+                    class="property-photo"
+                    src="${safe(item.url)}"
+                    controls
+                    playsinline
+                    preload="metadata"
+                  ></video>
+                `;
+              }
+
+              return '';
+            }).join('');
+          }
+
+          if (!mediaHTML) {
+            mediaHTML = `
+              <div class="property-photo-placeholder">
+                Property photo unavailable
+              </div>
             `;
           }
 
           return `
             <article class="property-card">
-              ${photoHTML}
+
+              <div class="property-media-list">
+                ${mediaHTML}
+              </div>
 
               <div class="property-content">
+
                 <span class="property-tag">
                   ${safe(property.listing_type)}
                 </span>
@@ -138,27 +157,32 @@ document.addEventListener('DOMContentLoaded', async function () {
 
                 ${property.area_sqft ? `
                   <p class="property-meta">
-                    <strong>Area:</strong> ${safe(property.area_sqft)} sq. ft.
+                    <strong>Area:</strong>
+                    ${safe(property.area_sqft)} sq. ft.
                   </p>
                 ` : ''}
 
                 ${property.bedrooms ? `
                   <p class="property-meta">
-                    <strong>Bedrooms:</strong> ${safe(property.bedrooms)}
+                    <strong>Bedrooms:</strong>
+                    ${safe(property.bedrooms)}
                   </p>
                 ` : ''}
 
                 ${property.bathrooms ? `
                   <p class="property-meta">
-                    <strong>Bathrooms:</strong> ${safe(property.bathrooms)}
+                    <strong>Bathrooms:</strong>
+                    ${safe(property.bathrooms)}
                   </p>
                 ` : ''}
 
                 ${property.description ? `
                   <p class="property-description">
-                    ${safe(property.description.length > 160
-                      ? property.description.substring(0, 160) + '...'
-                      : property.description)}
+                    ${safe(
+                      property.description.length > 160
+                        ? property.description.substring(0, 160) + '...'
+                        : property.description
+                    )}
                   </p>
                 ` : ''}
 
@@ -168,6 +192,7 @@ document.addEventListener('DOMContentLoaded', async function () {
                 >
                   Enquire Now
                 </a>
+
               </div>
             </article>
           `;
@@ -179,7 +204,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       mediaElement.addEventListener('error', function () {
         const placeholder = document.createElement('div');
         placeholder.className = 'property-photo-placeholder';
-        placeholder.textContent = 'Photo or video unavailable';
+        placeholder.textContent = 'Media unavailable';
         mediaElement.replaceWith(placeholder);
       });
     });
@@ -214,11 +239,11 @@ document.addEventListener('DOMContentLoaded', async function () {
           <p>Please contact us if you are looking to buy, sell, rent or lease.</p>
         </div>
       `;
+
       countElement.textContent = '0 properties found';
       return;
     }
 
-    // Load fresh signed media URLs in batches of 50.
     const propertyIds = allProperties.map(property => property.id);
     allMedia = [];
 
@@ -226,7 +251,8 @@ document.addEventListener('DOMContentLoaded', async function () {
       const batch = propertyIds.slice(i, i + 50);
 
       const mediaResponse = await fetch(
-        window.PBS_CONFIG.SUPABASE_URL + '/functions/v1/public-property-media',
+        window.PBS_CONFIG.SUPABASE_URL +
+          '/functions/v1/public-property-media',
         {
           method: 'POST',
           headers: {
