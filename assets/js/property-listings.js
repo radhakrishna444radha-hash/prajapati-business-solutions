@@ -186,12 +186,23 @@ document.addEventListener('DOMContentLoaded', async function () {
                   </p>
                 ` : ''}
 
-                <a
-                  class="btn btn-primary"
-                  href="enquiry.html?service=property"
-                >
-                  Enquire Now
-                </a>
+                <div class="property-card-actions">
+
+                  <a
+                    class="btn btn-primary"
+                    href="property-details.html?id=${encodeURIComponent(property.id)}"
+                  >
+                    View Details
+                  </a>
+
+                  <a
+                    class="btn btn-primary"
+                    href="enquiry.html?service=property"
+                  >
+                    Enquire Now
+                  </a>
+
+                </div>
 
               </div>
             </article>
@@ -310,3 +321,15 @@ document.addEventListener('DOMContentLoaded', async function () {
     countElement.textContent = 'Properties could not be loaded';
   }
 });
+  .property-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.property-card-actions a {
+  flex: 1;
+  text-align: center;
+  min-width: 120px;
+}
