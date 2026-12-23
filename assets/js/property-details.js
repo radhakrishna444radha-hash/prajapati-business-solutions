@@ -255,4 +255,3 @@ document.addEventListener('DOMContentLoaded', async function () {
 
   await loadProperty();
 });
-s
