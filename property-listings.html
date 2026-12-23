@@ -2,126 +2,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Property Listings | PRAJAPATI BUSINESS SOLUTIONS</title>
-<meta name="description" content="Explore property listings from PRAJAPATI BUSINESS SOLUTIONS in Madhya Pradesh.">
+  <title>Property Listings | PRAJAPATI BUSINESS SOLUTIONS</title>
+  <meta name="description" content="Explore property listings from PRAJAPATI BUSINESS SOLUTIONS in Madhya Pradesh.">
 
-<meta property="og:title" content="Property Listings | PRAJAPATI BUSINESS SOLUTIONS">
-<meta property="og:description" content="Explore properties available for sale, rent and lease.">
-<meta property="og:type" content="website">
+  <meta property="og:title" content="Property Listings | PRAJAPATI BUSINESS SOLUTIONS">
+  <meta property="og:description" content="Explore properties available for sale, rent and lease.">
+  <meta property="og:type" content="website">
 
-<meta name="theme-color" content="#0a2f33">
+  <meta name="theme-color" content="#0a2f33">
 
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/main.css">
-
-<style>
-.property-filters {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 14px;
-  margin-bottom: 28px;
-}
-
-.property-filters input,
-.property-filters select {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  font-size: 15px;
-  background: white;
-}
-
-.property-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-  gap: 24px;
-}
-
-.property-card {
-  background: white;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0,0,0,.05);
-}
-
-.property-photo {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  display: block;
-  background: #eee;
-}
-
-.property-photo-placeholder {
-  height: 220px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #e9eeee;
-  color: #536568;
-}
-
-.property-content {
-  padding: 20px;
-}
-
-.property-content h2 {
-  font-size: 21px;
-  margin: 0 0 12px;
-}
-
-.property-price {
-  color: #0a6465;
-  font-size: 21px;
-  font-weight: bold;
-  margin: 12px 0;
-}
-
-.property-meta {
-  color: #555;
-  line-height: 1.8;
-}
-
-.property-description {
-  color: #555;
-  line-height: 1.6;
-  margin: 12px 0;
-}
-
-.property-tag {
-  display: inline-block;
-  padding: 5px 10px;
-  background: #e8f2ef;
-  color: #0a5550;
-  border-radius: 5px;
-  font-size: 12px;
-  margin-right: 5px;
-  margin-bottom: 8px;
-  text-transform: capitalize;
-}
-
-.property-content .btn {
-  margin-top: 12px;
-}
-
-.empty {
-  padding: 35px 20px;
-  text-align: center;
-  background: #f5f5f5;
-  border-radius: 10px;
-}
-
-@media(max-width:650px) {
-  .property-filters {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/property-listings.css">
 </head>
 
 <body>
@@ -129,450 +24,159 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-<div class="container header-row">
+  <div class="container header-row">
 
-<a class="brand" href="index.html">
-<svg viewBox="0 0 64 64" aria-hidden="true">
-<rect width="64" height="64" rx="12" fill="#0a2f33"/>
-<circle cx="42" cy="22" r="11" fill="#f4b400"/>
-<path d="M10 54V34h14v20zM26 54V24h14v30zM42 54V38h12v16z" fill="#1b7a80"/>
-</svg>
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="12" fill="#0a2f33"/>
+        <circle cx="42" cy="22" r="11" fill="#f4b400"/>
+        <path d="M10 54V34h14v20zM26 54V24h14v30zM42 54V38h12v16z" fill="#1b7a80"/>
+      </svg>
 
-<span class="brand-name">
-PRAJAPATI BUSINESS SOLUTIONS
-<span class="brand-sub">Guna, Madhya Pradesh</span>
-</span>
-</a>
+      <span class="brand-name">
+        PRAJAPATI BUSINESS SOLUTIONS
+        <span class="brand-sub">Guna, Madhya Pradesh</span>
+      </span>
+    </a>
 
-<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" type="button">
-Menu
-</button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" type="button">
+      Menu
+    </button>
 
-<nav class="nav" id="site-nav" aria-label="Main">
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="services.html">Services</a></li>
-<li><a href="property-listings.html" aria-current="page">Listings</a></li>
-<li><a href="contact.html">Contact</a></li>
-<li><a class="btn btn-primary" href="enquiry.html">Send enquiry</a></li>
-</ul>
-</nav>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="property-listings.html" aria-current="page">Listings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-primary" href="enquiry.html">Send enquiry</a></li>
+      </ul>
+    </nav>
 
-</div>
+  </div>
 </header>
 
 <main id="main">
 
-<section class="page-head">
-<div class="container">
+  <section class="page-head">
+    <div class="container">
 
-<p class="crumbs">
-<a href="index.html">Home</a> / Property Listings
-</p>
+      <p class="crumbs">
+        <a href="index.html">Home</a> / Property Listings
+      </p>
 
-<h1>Property Listings</h1>
+      <h1>Property Listings</h1>
 
-<p>Explore properties available for sale, rent and lease.</p>
+      <p>Explore properties available for sale, rent and lease.</p>
 
-</div>
-</section>
+    </div>
+  </section>
 
-<section class="section">
-<div class="container">
+  <section class="section">
+    <div class="container">
 
-<div class="hero-actions" style="margin-bottom:30px;">
+      <div class="hero-actions property-actions">
 
-<a class="btn btn-dark" href="enquiry.html?service=property">
-Send a property enquiry
-</a>
+        <a class="btn btn-dark" href="enquiry.html?service=property">
+          Send a property enquiry
+        </a>
 
-<a class="btn btn-primary" href="submit-property.html">
-List Your Property
-</a>
+        <a class="btn btn-primary" href="submit-property.html">
+          List Your Property
+        </a>
 
-</div>
+      </div>
 
-<div class="property-filters">
+      <div class="property-filters">
 
-<input
-type="search"
-id="property-search"
-placeholder="Search property or location..."
-aria-label="Search properties"
->
+        <input
+          type="search"
+          id="property-search"
+          placeholder="Search property or location..."
+          aria-label="Search properties"
+        >
 
-<select id="listing-filter" aria-label="Filter by listing type">
-<option value="">All Listings</option>
-<option value="sale">For Sale</option>
-<option value="rent">For Rent</option>
-<option value="lease">For Lease</option>
-</select>
+        <select id="listing-filter" aria-label="Filter by listing type">
+          <option value="">All Listings</option>
+          <option value="sale">For Sale</option>
+          <option value="rent">For Rent</option>
+          <option value="lease">For Lease</option>
+        </select>
 
-<select id="city-filter" aria-label="Filter by city">
-<option value="">All Cities</option>
-</select>
+        <select id="city-filter" aria-label="Filter by city">
+          <option value="">All Cities</option>
+        </select>
 
-</div>
+      </div>
 
-<p id="property-count"></p>
+      <p id="property-count" aria-live="polite"></p>
 
-<div id="property-listings-container">
-<p>Loading properties...</p>
-</div>
+      <div id="property-listings-container">
+        <p>Loading properties...</p>
+      </div>
 
-</div>
-</section>
+    </div>
+  </section>
 
 </main>
 
 <footer class="site-footer">
-<div class="container">
+  <div class="container">
 
-<div class="foot-grid">
+    <div class="foot-grid">
 
-<div>
-<h2>PRAJAPATI BUSINESS SOLUTIONS</h2>
-<p>
-Property, security guard and solar services in Guna, Indore,
-Ujjain, Gwalior and nearby districts of Madhya Pradesh.
-</p>
-</div>
+      <div>
+        <h2>PRAJAPATI BUSINESS SOLUTIONS</h2>
+        <p>
+          Property, security guard and solar services in Guna, Indore,
+          Ujjain, Gwalior and nearby districts of Madhya Pradesh.
+        </p>
+      </div>
 
-<div>
-<h2>Services</h2>
-<ul>
-<li><a href="property-services.html">Property Services</a></li>
-<li><a href="security-guard-services.html">Security Guard Services</a></li>
-<li><a href="solar-services.html">Solar Services</a></li>
-<li><a href="property-listings.html">Property Listings</a></li>
-</ul>
-</div>
+      <div>
+        <h2>Services</h2>
+        <ul>
+          <li><a href="property-services.html">Property Services</a></li>
+          <li><a href="security-guard-services.html">Security Guard Services</a></li>
+          <li><a href="solar-services.html">Solar Services</a></li>
+          <li><a href="property-listings.html">Property Listings</a></li>
+        </ul>
+      </div>
 
-<div>
-<h2>Company</h2>
-<ul>
-<li><a href="about.html">About Us</a></li>
-<li><a href="contact.html">Contact</a></li>
-<li><a href="enquiry.html">Enquiry</a></li>
-<li><a href="privacy-policy.html">Privacy Policy</a></li>
-<li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
-</ul>
-</div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
 
-<div>
-<h2>Contact</h2>
-<ul>
-<li>Guna, Madhya Pradesh, India</li>
-<li><a href="tel:+919039872926">+91 90398 72926</a></li>
-<li><a href="mailto:radhakrishna444radha@gmail.com">radhakrishna444radha@gmail.com</a></li>
-</ul>
-</div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li>Guna, Madhya Pradesh, India</li>
+          <li><a href="tel:+919039872926">+91 90398 72926</a></li>
+          <li><a href="mailto:radhakrishna444radha@gmail.com">radhakrishna444radha@gmail.com</a></li>
+        </ul>
+      </div>
 
-</div>
+    </div>
 
-<p class="foot-note">
-&copy; <span id="year">2026</span> PRAJAPATI BUSINESS SOLUTIONS. All rights reserved.
-</p>
+    <p class="foot-note">
+      &copy; <span id="year">2026</span> PRAJAPATI BUSINESS SOLUTIONS. All rights reserved.
+    </p>
 
-</div>
+  </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/site.js"></script>
-
-<script>
-document.addEventListener('DOMContentLoaded', async function () {
-
-  const container = document.getElementById('property-listings-container');
-  const searchInput = document.getElementById('property-search');
-  const listingFilter = document.getElementById('listing-filter');
-  const cityFilter = document.getElementById('city-filter');
-  const countElement = document.getElementById('property-count');
-
-  let allProperties = [];
-  let allMedia = [];
-
-  function safe(value) {
-    return String(value ?? '').replace(/[&<>"']/g, function(char) {
-      return {
-        '&': '&amp;',
-        '<': '&lt;',
-        '>': '&gt;',
-        '"': '&quot;',
-        "'": '&#39;'
-      }[char];
-    });
-  }
-
-  function formatPrice(price) {
-    if (!price || Number(price) <= 0) {
-      return 'Contact for price';
-    }
-
-    return '₹' + Number(price).toLocaleString('en-IN');
-  }
-
-  function getPropertyMedia(propertyId) {
-    return allMedia
-      .filter(media => media.property_id === propertyId)
-      .sort((a, b) => {
-        if (a.is_cover !== b.is_cover) {
-          return a.is_cover ? -1 : 1;
-        }
-        return a.sort_order - b.sort_order;
-      });
-  }
-
-  function renderProperties() {
-
-    const search = searchInput.value.trim().toLowerCase();
-    const listing = listingFilter.value;
-    const city = cityFilter.value;
-
-    const filtered = allProperties.filter(property => {
-
-      const searchText = [
-        property.title,
-        property.city,
-        property.state,
-        property.property_type,
-        property.address,
-        property.description
-      ].join(' ').toLowerCase();
-
-      return (
-        (!search || searchText.includes(search)) &&
-        (!listing || property.listing_type === listing) &&
-        (!city || property.city === city)
-      );
-    });
-
-    countElement.textContent =
-      filtered.length + (filtered.length === 1 ? ' property found' : ' properties found');
-
-    if (!filtered.length) {
-      container.innerHTML = `
-        <div class="empty">
-          <h2>No matching properties found</h2>
-          <p>Try changing your search or filters.</p>
-        </div>
-      `;
-      return;
-    }
-
-    container.innerHTML = `
-      <div class="property-grid">
-        ${filtered.map(property => {
-
-          const media = getPropertyMedia(property.id);
-          const cover = media[0];
-
-          let photoHTML = `
-            <div class="property-photo-placeholder">
-              Property photo unavailable
-            </div>
-          `;
-
-          if (cover && cover.url && cover.media_type === 'image') {
-            photoHTML = `
-              <img
-                class="property-photo"
-                src="${safe(cover.url)}"
-                alt="${safe(property.title)}"
-                loading="lazy"
-                onerror="this.outerHTML='<div class=\\'property-photo-placeholder\\'>Photo unavailable</div>'"
-              >
-            `;
-          } else if (cover && cover.url && cover.media_type === 'video') {
-            photoHTML = `
-              <video
-                class="property-photo"
-                src="${safe(cover.url)}"
-                controls
-                preload="metadata"
-              ></video>
-            `;
-          }
-
-          const price = formatPrice(property.price);
-
-          return `
-            <article class="property-card">
-
-              ${photoHTML}
-
-              <div class="property-content">
-
-                <span class="property-tag">
-                  ${safe(property.listing_type)}
-                </span>
-
-                <span class="property-tag">
-                  ${safe(property.property_type)}
-                </span>
-
-                <h2>${safe(property.title)}</h2>
-
-                <p class="property-meta">
-                  <strong>Location:</strong>
-                  ${safe(property.city)}, ${safe(property.state)}
-                </p>
-
-                <p class="property-price">
-                  ${safe(price)}
-                </p>
-
-                ${property.area_sqft ? `
-                  <p class="property-meta">
-                    <strong>Area:</strong> ${safe(property.area_sqft)} sq. ft.
-                  </p>
-                ` : ''}
-
-                ${property.bedrooms ? `
-                  <p class="property-meta">
-                    <strong>Bedrooms:</strong> ${safe(property.bedrooms)}
-                  </p>
-                ` : ''}
-
-                ${property.bathrooms ? `
-                  <p class="property-meta">
-                    <strong>Bathrooms:</strong> ${safe(property.bathrooms)}
-                  </p>
-                ` : ''}
-
-                ${property.description ? `
-                  <p class="property-description">
-                    ${safe(property.description.length > 160
-                      ? property.description.substring(0, 160) + '...'
-                      : property.description)}
-                  </p>
-                ` : ''}
-
-                <a
-                  class="btn btn-primary"
-                  href="enquiry.html?service=property"
-                >
-                  Enquire Now
-                </a>
-
-              </div>
-            </article>
-          `;
-
-        }).join('')}
-      </div>
-    `;
-  }
-
-  try {
-
-    if (!window.supabase || !window.PBS_CONFIG) {
-      throw new Error('Supabase library or configuration is missing.');
-    }
-
-    const db = window.supabase.createClient(
-      window.PBS_CONFIG.SUPABASE_URL,
-      window.PBS_CONFIG.SUPABASE_ANON_KEY
-    );
-
-    // LOAD APPROVED PROPERTIES
-
-    const { data, error } = await db
-      .from('properties')
-      .select('id,title,description,property_type,listing_type,city,state,address,price,area_sqft,bedrooms,bathrooms,created_at')
-      .eq('review_status', 'approved')
-      .eq('is_published', true)
-      .eq('status', 'available')
-      .order('created_at', { ascending: false });
-
-    if (error) throw error;
-
-    allProperties = data || [];
-
-    if (!allProperties.length) {
-      container.innerHTML = `
-        <div class="empty">
-          <h2>No properties available right now</h2>
-          <p>Please contact us if you are looking to buy, sell, rent or lease.</p>
-        </div>
-      `;
-      countElement.textContent = '0 properties found';
-      return;
-    }
-
-    // LOAD FRESH PRIVATE MEDIA LINKS
-
-    const propertyIds = allProperties.map(property => property.id);
-
-    const mediaResponse = await fetch(
-      window.PBS_CONFIG.SUPABASE_URL +
-      '/functions/v1/public-property-media',
-      {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'apikey': window.PBS_CONFIG.SUPABASE_ANON_KEY
-        },
-        body: JSON.stringify({
-          property_ids: propertyIds.slice(0, 50)
-        })
-      }
-    );
-
-    if (!mediaResponse.ok) {
-      throw new Error('Unable to load property photos.');
-    }
-
-    const mediaResult = await mediaResponse.json();
-
-    if (!mediaResult.success) {
-      throw new Error('Property media could not be loaded.');
-    }
-
-    allMedia = mediaResult.media || [];
-
-    // LOAD CITY FILTER
-
-    const cities = [...new Set(
-      allProperties
-        .map(property => property.city)
-        .filter(Boolean)
-    )].sort();
-
-    cities.forEach(city => {
-      const option = document.createElement('option');
-      option.value = city;
-      option.textContent = city;
-      cityFilter.appendChild(option);
-    });
-
-    // FILTER EVENTS
-
-    searchInput.addEventListener('input', renderProperties);
-    listingFilter.addEventListener('change', renderProperties);
-    cityFilter.addEventListener('change', renderProperties);
-
-    // DISPLAY PROPERTIES
-
-    renderProperties();
-
-  } catch (error) {
-
-    console.error('Property loading error:', error);
-
-    container.innerHTML = `
-      <div class="empty">
-        <h2>Unable to load properties</h2>
-        <p>Please try again later or contact us.</p>
-      </div>
-    `;
-
-  }
-
-});
-</script>
+<script src="assets/js/property-listings.js"></script>
 
 </body>
 </html>
