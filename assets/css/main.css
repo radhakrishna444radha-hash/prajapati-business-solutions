@@ -127,3 +127,202 @@ p{margin:0 0 1em;max-width:68ch}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-status.ok{background:#e1f2e9;border-left-color:#1b7a55}
 .nav-toggle[aria-expanded="true"]{background:var(--ink);color:var(--white)}
+/* ==========================================
+   PBS PROPERTY SUBMISSION FORM - PREMIUM DESIGN
+========================================== */
+
+.form-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: #ffffff;
+  border: 1px solid #d3dcda;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(10, 47, 51, 0.08);
+}
+
+.form-container .section-heading {
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #d3dcda;
+}
+
+.form-container .section-heading h2 {
+  color: #0a2f33;
+  margin-bottom: .5rem;
+}
+
+.form-container .section-heading p {
+  color: #4d6266;
+  margin-bottom: 0;
+}
+
+#property-submit-form {
+  display: grid;
+  gap: 1.35rem;
+}
+
+#property-submit-form h3 {
+  color: #0f5257;
+  font-size: 1.35rem;
+  padding-top: 1.5rem;
+  margin: .5rem 0 0;
+  border-top: 1px solid #d3dcda;
+}
+
+#property-submit-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+}
+
+#property-submit-form label {
+  font-weight: 700;
+  color: #0a2f33;
+  font-size: .96rem;
+}
+
+#property-submit-form input:not([type="checkbox"]):not([type="file"]),
+#property-submit-form select,
+#property-submit-form textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: .85rem 1rem;
+  border: 1px solid #c5d2d0;
+  border-radius: 9px;
+  background: #f9fbfa;
+  color: #0a2f33;
+  font: inherit;
+  font-size: 1rem;
+  transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+#property-submit-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+#property-submit-form input:focus,
+#property-submit-form select:focus,
+#property-submit-form textarea:focus {
+  outline: none;
+  border-color: #1b7a80;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(27, 122, 128, .12);
+}
+
+#property-submit-form input::placeholder,
+#property-submit-form textarea::placeholder {
+  color: #829395;
+}
+
+#property-submit-form small {
+  color: #4d6266;
+  font-size: .88rem;
+}
+
+#property-submit-form input[type="file"] {
+  width: 100%;
+  padding: 1.2rem;
+  border: 2px dashed #9db8b5;
+  border-radius: 10px;
+  background: #f3f8f7;
+  color: #0a2f33;
+  cursor: pointer;
+}
+
+#property-submit-form input[type="file"]:hover {
+  border-color: #0f5257;
+  background: #edf5f3;
+}
+
+#property-submit-form .consent-group {
+  padding: 1.2rem;
+  background: #f3f8f7;
+  border: 1px solid #d3dcda;
+  border-radius: 10px;
+}
+
+#property-submit-form .consent-group label {
+  display: flex;
+  align-items: flex-start;
+  gap: .8rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+#property-submit-form input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  margin-top: .2rem;
+  flex: none;
+  accent-color: #0f5257;
+}
+
+#property-submit-form .cf-turnstile {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#property-submit-form .notice {
+  max-width: 100%;
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+#property-form-message {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+#property-submit-form #property-submit-button {
+  width: 100%;
+  min-height: 56px;
+  padding: 1rem 1.5rem;
+  border: 0;
+  border-radius: 10px;
+  background: #0a2f33;
+  color: #ffffff;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+#property-submit-form #property-submit-button:hover {
+  background: #0f5257;
+  transform: translateY(-2px);
+}
+
+#property-submit-form #property-submit-button:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 600px) {
+  .form-container {
+    padding: 1.15rem;
+    border-radius: 12px;
+  }
+
+  #property-submit-form {
+    gap: 1.1rem;
+  }
+
+  #property-submit-form h3 {
+    font-size: 1.2rem;
+  }
+
+  #property-submit-form input:not([type="checkbox"]):not([type="file"]),
+  #property-submit-form select,
+  #property-submit-form textarea {
+    font-size: 16px;
+  }
+
+  #property-submit-form input[type="file"] {
+    padding: .9rem;
+  }
+}
